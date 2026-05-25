@@ -1,0 +1,9 @@
+{
+  "config": "B1_SVM",
+  "coarse_accuracy": 0.7391,
+  "coarse_weighted_f1": 0.7347,
+  "coarse_macro_f1": 0.7485,
+  "fine_accuracy": 0.7174,
+  "fine_weighted_f1": 0.7267,
+  "fine_macro_f1": 0.6914
+}

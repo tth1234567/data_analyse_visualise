@@ -1,0 +1,9 @@
+{
+  "config": "Final",
+  "coarse_accuracy": 0.7391,
+  "coarse_weighted_f1": 0.742,
+  "coarse_macro_f1": 0.7357,
+  "fine_accuracy": 0.7065,
+  "fine_weighted_f1": 0.6923,
+  "fine_macro_f1": 0.6953
+}

@@ -1,0 +1,9 @@
+{
+  "config": "B2_BERT",
+  "coarse_accuracy": 0.7826,
+  "coarse_weighted_f1": 0.7835,
+  "coarse_macro_f1": 0.7657,
+  "fine_accuracy": 0.7174,
+  "fine_weighted_f1": 0.7081,
+  "fine_macro_f1": 0.6842
+}
